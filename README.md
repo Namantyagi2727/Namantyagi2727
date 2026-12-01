@@ -1,4 +1,4 @@
-![Illustrated desktop with a laptop, system-design notebook, tea, model racing car, and game controller.](assets/desk-overhead.webp)
+![Boarding pass for Naman Tyagi, Software Engineer, flying Delhi to New York.](assets/boarding-pass.svg)
 
 I'm Naman Tyagi, a software engineer working across applied AI and machine learning, LLM systems, computer vision, and cloud.
 
@@ -33,7 +33,24 @@ Kafka ingestion of live OpenSky flight data, Spark Structured Streaming risk sco
 Runs Slither on Solidity contracts, ranks findings by severity, and summarizes them with a local FLAN-T5 model; a second tab forecasts next-block Ethereum base fees with a PyTorch GRU.
 `Python · Slither · Hugging Face Transformers · PyTorch · Streamlit`
 
+## Hackathons
+
+### [Elsewhere](https://github.com/arnabd1999/Hackathon-elsewhere) — 1st Place Overall, [Ground Truth: The Live Agents Hackathon](https://ground-truth-you-hack.devpost.com/) (You.com), Nov 2026
+Finds the real companies that already tried a startup idea, in its own industry and others, and checks whether each is alive today, with every quote matched against its source page (82% found verbatim across two recorded demo runs). I connected the frontend to the backend for live search, replays, and deep dives. Listed as the winner in You.com's [awesome-you](https://github.com/youdotcom-oss/awesome-you#ground-truth-the-live-agents-hackathon).
+`Python · FastAPI · You.com APIs · JavaScript` · [live demo](https://elsewhere-8t65.onrender.com) · [video](https://youtu.be/t6nW4qDTuVg) · [Devpost](https://devpost.com/software/elsewhere-of2s16)
+
+### [Shadow Market](https://github.com/Namantyagi2727/shadow-market) — Gemini 4 NYC Hackathon, Nov 2026
+A live pitch room: one laptop listens to the judges while six specialist agents research the pitch, and the founder's laptop gets an answer card for each judge question, about 5 seconds after it's asked in live tests with venue noise. I built the backend: pitch-end detection, verified judge questions, and the answer cards.
+`Python · Gemini · Speech-to-text` · [video](https://youtu.be/J-CM9RrJbDA)
+
+### [TrustGate](https://github.com/arnabdas1999/TrustGate) — Toggle Wars (Flagsmith), Nov 2026
+Finds which feature-flag change broke an AI agent by replaying the release in a sandbox, then reverts only that flag after a human approves the exact fix. 12 of 12 automated eval runs named the right culprit. I built the approval gate, the repair-and-verify orchestrator, local-model support, and the eval bench.
+`Python · Flagsmith · Ollama · MCP` · [video](https://youtu.be/auRecGqIVq4)
+
 ## Experience
+
+**Backend AI Engineer — Stealth** · Sep 2026 – present\
+Lead a backend team's day-to-day work on a Django REST platform: reviewing and merging teammates' work, making CI test every pull request (223 tests), API and data fixes, and the company's DNS and email migration.
 
 **Computer Vision Researcher — FAMS Lab, NYU Tandon** · Sep 2025 – present\
 Real-time detection and localization of kidney stones in microscopic-camera video, from preprocessing to live-stream inference. Involved through NYU's Vertically Integrated Projects program since Fall 2025; Volunteer Research Assistant since September 2026.
