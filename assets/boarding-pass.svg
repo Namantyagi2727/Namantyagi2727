@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Boarding pass for Naman Tyagi, Software Engineer, flying Delhi to New York">
+  <mask id="notches">
+    <rect width="900" height="300" fill="#fff"/>
+    <circle cx="720" cy="0" r="14" fill="#000"/>
+    <circle cx="720" cy="300" r="14" fill="#000"/>
+  </mask>
+  <rect width="900" height="300" rx="20" fill="#ECEAE4" mask="url(#notches)"/>
+  <line x1="720" y1="20" x2="720" y2="280" stroke="#C4C1B6" stroke-width="3" stroke-dasharray="3 6"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="44" y="52" font-size="13" letter-spacing="2.5" fill="#6A6963">BOARDING PASS</text>
+    <text x="680" y="52" font-size="13" letter-spacing="1.5" fill="#A54A42" text-anchor="end">namantyagi.dev</text>
+    <text x="44" y="162" font-size="40" font-weight="600" fill="#171715">DEL</text>
+    <text x="680" y="162" font-size="40" font-weight="600" fill="#171715" text-anchor="end">NYC</text>
+    <text x="44" y="226" font-size="11" letter-spacing="1.8" fill="#6A6963">ROLE</text>
+    <text x="270" y="226" font-size="11" letter-spacing="1.8" fill="#6A6963">CLASS</text>
+    <text x="760" y="70" font-size="24" font-weight="600" fill="#355C8A">NYC</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#171715">
+    <text x="44" y="108" font-size="42" font-weight="600">Naman Tyagi</text>
+    <text x="44" y="252" font-size="17">Software Engineer</text>
+    <text x="270" y="252" font-size="17">Applied AI · LLM systems · CV</text>
+  </g>
+  <line x1="136" y1="148" x2="572" y2="148" stroke="#A54A42" stroke-width="2.5"/>
+  <g fill="#171715">
+    <rect x="755" y="92" width="110" height="5"/><rect x="755" y="103" width="110" height="2"/><rect x="755" y="111" width="110" height="8"/><rect x="755" y="125" width="110" height="3"/><rect x="755" y="134" width="110" height="2"/><rect x="755" y="142" width="110" height="10"/><rect x="755" y="158" width="110" height="4"/><rect x="755" y="168" width="110" height="2"/><rect x="755" y="176" width="110" height="7"/><rect x="755" y="189" width="110" height="3"/><rect x="755" y="198" width="110" height="9"/><rect x="755" y="213" width="110" height="2"/><rect x="755" y="221" width="110" height="5"/><rect x="755" y="232" width="110" height="3"/><rect x="755" y="241" width="110" height="8"/>
+  </g>
+</svg>
