@@ -10,16 +10,16 @@ MS in Computer Science, NYU Tandon (May 2026) · Brooklyn, NY
 ## Selected builds
 
 ### [Prism](https://github.com/Namantyagi2727/prism) — LLM gateway
-A self-hosted gateway putting OpenAI, Anthropic, and local Ollama models behind one OpenAI-compatible endpoint, with hand-rolled circuit-breaker failover, PII/prompt-injection guardrails, caching, and cost tracking. With Ollama made unreachable in a local load test, fast-model traffic held a 0.00% failure rate (1 stray timeout in 31,488 requests) — one machine, mock providers, not production.
+A self-hosted gateway putting OpenAI, Anthropic, and local Ollama models behind one OpenAI-compatible endpoint, with hand-rolled circuit-breaker failover, PII/prompt-injection guardrails, caching, and cost tracking. With Ollama unreachable in a two-minute local load test, 164 of 165 fast-model requests were still answered by a mock provider: one machine, not production.
 `FastAPI · PostgreSQL · Redis · Docker · Prometheus/Grafana/OpenTelemetry` · [project page](https://namantyagi2727.github.io/prism/)
 
-### [RAGBase](https://github.com/Namantyagi2727/ragbase) — offline document Q&A
-Fully local Q&A over PDFs, Word files, spreadsheets, and images (with OCR): hybrid FAISS + TF-IDF retrieval, cross-encoder reranking, and cited answers from a local Ollama model. No cloud, no API keys.
-`Python · LangChain · FAISS · Ollama · Streamlit`
+### [RAGBase](https://github.com/Namantyagi2727/ragbase) — local RAG, with a fair test of agents
+Retrieval-augmented generation (RAG) over your own PDFs, Word files, spreadsheets, and images, fully local, with cited answers. I also tested whether AI agents are worth it: on 80 locked questions with three local models, an agent got fewer answers right than a single search, and a multi-agent team wasn't clearly better and took 4 to 5.5 times as long.
+`Python · LangChain · LangGraph · FAISS · Ollama` · [results](https://namantyagi2727.github.io/ragbase/#results)
 
-### [ConTicx](https://github.com/Namantyagi2727/ConTicx) — ticket booking (Juspay take-home)
-Server-side pricing, 10-minute atomic Redis inventory holds, and Hyperswitch sandbox checkout, webhooks, and refunds (test payments only). In a spike test, 15 concurrent requests for 10 tickets produced exactly 10 orders.
-`Next.js · TypeScript · Redis · Hyperswitch` · [live demo](https://conticx.vercel.app)
+### [ConTicx](https://github.com/Namantyagi2727/ConTicx) — ticket booking and payments
+Server-side pricing, 10-minute atomic Redis inventory holds, and Stripe checkout with signed webhooks, in test mode only. In a spike test, 15 concurrent requests for 10 tickets produced exactly 10 orders.
+`Next.js · TypeScript · Redis · PostgreSQL · Stripe` · [demo of the older version](https://conticx.vercel.app)
 
 ### [Immune Cell Population Analysis](https://github.com/Namantyagi2727/teiko-cell-population-analysis) — Teiko take-home
 A reproducible pipeline and dashboard for the assignment's cell-count dataset, comparing responders and non-responders with Mann-Whitney U, Benjamini-Hochberg FDR, and effect sizes — a null result, reported as one. 15 pytest tests run in CI.
@@ -44,7 +44,7 @@ A live pitch room: one laptop listens to the judges while six specialist agents 
 `Python · Gemini · Speech-to-text` · [video](https://youtu.be/J-CM9RrJbDA)
 
 ### [TrustGate](https://github.com/arnabdas1999/TrustGate) — Toggle Wars (Flagsmith), Nov 2026
-Finds which feature-flag change broke an AI agent by replaying the release in a sandbox, then reverts only that flag after a human approves the exact fix. 12 of 12 automated eval runs named the right culprit. I built the approval gate, the repair-and-verify orchestrator, local-model support, and the eval bench.
+Finds which feature-flag change broke an AI agent by replaying the release in a sandbox, then reverts only that flag after a human approves the exact fix. 12 of 12 automated eval runs named the right culprit. I built the approval gate, the repair-and-verify orchestrator, and local-model support; Arnab built the eval benchmark.
 `Python · Flagsmith · Ollama · MCP` · [video](https://youtu.be/auRecGqIVq4)
 
 ## Experience
